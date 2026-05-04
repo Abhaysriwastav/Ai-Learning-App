@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100 antialiased overflow-x-hidden;
+    font-family: 'Outfit', sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+  }
+  
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-2xl border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.4)];
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { @apply bg-transparent; }
+  ::-webkit-scrollbar-thumb { @apply bg-slate-800 rounded-full hover:bg-slate-700 transition-colors; }
+}
+
+/* Animated Mesh Gradient Background */
+.mesh-gradient {
+  position: fixed;
+  top: 0; left: 0; width: 100vw; height: 100vh;
+  z-index: -1;
+  background-color: #020617;
+  overflow: hidden;
+}
+
+.blob {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.4;
+  animation: move 20s infinite alternate ease-in-out;
+}
+
+.blob-1 { background: #3b82f6; top: -100px; left: -100px; animation-duration: 25s; }
+.blob-2 { background: #a855f7; bottom: -100px; right: -100px; animation-duration: 30s; animation-delay: -5s; }
+.blob-3 { background: #ec4899; top: 20%; right: 10%; animation-duration: 22s; animation-delay: -2s; }
+.blob-4 { background: #10b981; bottom: 10%; left: 15%; animation-duration: 28s; animation-delay: -8s; }
+
+@keyframes move {
+  0% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(100px, 50px) scale(1.1); }
+  100% { transform: translate(-50px, 100px) scale(0.9); }
+}
+
+/* Modern Text Gradients */
+.gradient-heading {
+  @apply text-transparent bg-clip-text bg-gradient-to-r from-pink-500 via-purple-500 to-indigo-500 font-black;
+}
+
+.gradient-subheading {
+  @apply text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500 font-bold;
+}

@@ -1,0 +1,103 @@
+# AI ENGINEER MASTERCLASS - FULL COURSE CONTENT
+
+## MODULE 01: HOW LLMS ACTUALLY WORK
+What you’ll learn:
+- Transformer Architecture – self‑attention, multi‑head attention, positional encodings, feed‑forward layers.
+- Training Pipeline – pre‑training, supervised fine‑tuning (SFT), reinforcement learning from human feedback (RLHF).
+- Inference Flow – tokenisation → embeddings → transformer layers → logits → sampling.
+
+Core Concepts:
+- Self-Attention: Reading a whole page at once and instantly knowing which words relate.
+- Multi-Head: Multiple experts looking at the same sentence from different perspectives.
+- Positional Encoding: Adding line numbers to a poem so the model knows order.
+
+---
+
+## MODULE 02: LLM FUNDAMENTALS
+Topics Covered:
+1. Tokenisation – why token count impacts cost & quality.
+2. Embedding Models – why different models produce different vectors.
+3. Fine‑Tuning Mechanics – what changes inside the neural net.
+4. LoRA vs Full‑Fine‑Tuning – trade‑offs and when to use each.
+5. Over‑fitting – loss vs real‑world quality.
+
+Key Insights:
+- Tokenisation is analogous to chopping a LEGO train into bricks.
+- Embeddings map tokens into a high‑dimensional space.
+- LoRA injects tiny trainable matrices, leaving the massive base model frozen.
+
+---
+
+## MODULE 03: PROMPTING & CONTEXT
+Core Areas:
+- Few‑Shot vs Zero‑Shot – when examples help and when they help.
+- Determinism at Temperature 0 – hidden sources of randomness.
+- Robust System Prompts – injection resistance, persona boundaries.
+- Pass‑Through vs Retrieval (RAG) – cost‑benefit analysis.
+- Memory Patterns – short‑term, summary, and long‑term memory.
+
+---
+
+## MODULE 04: RAG SYSTEMS
+Topics:
+- Chunking strategies (fixed‑size, semantic, AST‑aware).
+- Choosing a Vector DB (scale, hybrid search, metadata filtering).
+- Why good retrieval metrics don’t guarantee good answers.
+- LLM‑as‑a‑judge evaluation (RAGAS, TruLens).
+- Re‑embedding workflow when the embedding model changes.
+
+---
+
+## MODULE 05: MLOPS & LLMOPS
+Monitoring Pillars:
+- Latency – TTFT, TPS.
+- Cost – tokens per request, prompt size.
+- Quality – hallucination rate, toxicity, user feedback.
+- CI/CD – Golden dataset, evaluator LLM, regression detection.
+- Logging – sampling, version IDs, cold storage.
+- Guardrails – secondary model checks before returning output.
+
+---
+
+## MODULE 06: COST & LATENCY
+Core Points:
+- Hidden token usage in system prompts & RAG chunks.
+- Quantisation (INT4/INT8) – performance vs quality trade-off.
+- Hosted APIs vs Open‑Source models.
+- Semantic caching & request batching.
+- TTFT diagnosis.
+
+---
+
+## MODULE 07: SYSTEM DESIGN
+Decision Tree:
+- LLM vs Traditional Code.
+- Fallback Strategy – retry, secondary provider, graceful degradation.
+- Data Store Choice – SQL vs NoSQL vs Vector DB.
+- Predictable Output – temperature 0, schema enforcement.
+
+---
+
+## MODULE 08: AGENTIC AI & AUTONOMY
+What is an AI Agent?
+An Agent is an LLM with Agency: Reason, Act, Iterate.
+
+The ReAct Pattern:
+Thought -> Action -> Observation -> Thought (Loop).
+
+Visual Orchestration with n8n:
+Visual interface for production agents with human-in-the-loop support.
+
+---
+
+## GLOSSARY OF TERMS
+- Tokens: The basic units of text processed by LLMs.
+- Embeddings: Numerical vectors representing meaning.
+- Parameters: Internal variables adjusted during training.
+- Self-Attention: Mechanism for weighing word importance.
+- Quantization: Reducing precision to save memory.
+- RAG: Retrieval Augmented Generation.
+- RLHF: Reinforcement Learning from Human Feedback.
+- Logits: Raw scores before softmax.
+- Vector DB: Database optimized for vector search.
+- Context Window: Max tokens a model can process.
