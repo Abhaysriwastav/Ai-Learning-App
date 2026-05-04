@@ -148,6 +148,4 @@ After completing all modules, the platform unlocks the capstone project:
 
 ---
 
-## License
 
-MIT
